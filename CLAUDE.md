@@ -21,6 +21,13 @@ Papers written by Tasso Evangelista, as Typst sources with their generated PDFs.
 - Compile without warnings, and check that the page count changed only when expected (`mise exec -- pdfinfo …`).
 - Look at the pages that changed: render them with `mise exec -- pdftoppm …` and inspect the images. Use `mise exec -- pdftotext …` to check text, numbering and cross-references.
 
+## Checking sources
+
+- Check factual claims (dates, names, figures, historical and technical statements) against a source before writing or keeping them, whether the authors wrote them or you did. Prefer primary sources and reference works; don't rely on memory.
+- Check each reference entry against the work itself or a library catalog: authors, title, editor, edition, volume, place, publisher, year, pages, URL. Don't invent or complete missing data by guessing; mark it as unverified instead.
+- Make sure a cited work actually says what the text attributes to it. If only the abstract or a summary was read, say so.
+- When a claim has no source or a source contradicts the text, don't rewrite it on your own: report it to the user and record it among the document's open points, noting what was checked, where, and what was not.
+
 ## Conventions
 
 - Commit messages: `new(scope): …` for a new paper, otherwise `fix`, `chore` or `refactor`, with the top-level folder as scope.
