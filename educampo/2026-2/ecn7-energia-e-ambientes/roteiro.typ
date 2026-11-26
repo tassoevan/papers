@@ -633,6 +633,18 @@ _Alternativa C, incorreta:_ os dados da tabela mostram o oposto: o Ensaio II tev
 _Alternativa D, incorreta:_ os dados empíricos comprovam forte dependência entre a temperatura da zona fria e a rotação do volante (42, 78 e 126 RPM).
 ]
 
+// Referências que o texto teórico (Apêndice A) também cita: a versão avulsa
+// dele (texto-teorico.typ) as repete no quadro "Para saber mais".
+#let referencias-do-texto = (
+  ashworth: [ASHWORTH, William B. Robert Stirling. *Scientist of the Day*, Kansas City: Linda Hall Library, 25 out. 2019. Disponível em: https://www.lindahall.org/about/news/scientist-of-the-day/robert-stirling. Acesso em: 26 nov. 2026.],
+  bromberg: [BROMBERG, Howard. Robert Stirling. In: BENSON, Alvin K. (ed.). *Great lives from history*: inventors and inventions. Pasadena: Salem Press, 2010. v. 4, p. 1037-1039.],
+  dreier: [DREIER, Casey. NASA just cancelled its advanced spacecraft power program. *The Planetary Society*, [_S. l._], 15 nov. 2013. Disponível em: https://www.planetary.org/articles/20131115-nasa-just-cancelled-its-asrg-program. Acesso em: 26 nov. 2026.],
+  kongtragool: [KONGTRAGOOL, Bancha; WONGWISES, Somchai. A review of solar-powered Stirling engines and low temperature differential Stirling engines. *Renewable and Sustainable Energy Reviews*, v. 7, n. 2, p. 131-154, 2003. DOI: https://doi.org/10.1016/S1364-0321(02)00053-9.],
+  podesser: [PODESSER, Erich. Electricity production in rural villages with a biomass Stirling engine. *Renewable Energy*, v. 16, n. 1, p. 1049-1052, 1999. DOI: https://doi.org/10.1016/S0960-1481(98)00369-3.],
+  saab: [SAAB. The secret to the world's most silent submarine. *Saab*, [_S. l._], 24 mar. 2015. Disponível em: https://saab.com/newsroom/stories/2015/march/the-secret-to-the-worlds-most-silent-submarine. Acesso em: 26 nov. 2026.],
+  thombare: [THOMBARE, D. G.; VERMA, S. K. Technological development in the Stirling cycle engines. *Renewable and Sustainable Energy Reviews*, v. 12, n. 1, p. 1-38, 2008. DOI: https://doi.org/10.1016/j.rser.2006.07.001.],
+)
+
 #heading(numbering: none)[Referências]
 
 // Referências conforme a NBR 6023: alinhadas à esquerda, em espaçamento
@@ -643,11 +655,11 @@ _Alternativa D, incorreta:_ os dados empíricos comprovam forte dependência ent
 
   ANDERSON, Lorin W.; KRATHWOHL, David R. (ed.). *A taxonomy for learning, teaching, and assessing*: a revision of Bloom's taxonomy of educational objectives. New York: Longman, 2001.
 
-  ASHWORTH, William B. Robert Stirling. *Scientist of the Day*, Kansas City: Linda Hall Library, 25 out. 2019. Disponível em: https://www.lindahall.org/about/news/scientist-of-the-day/robert-stirling. Acesso em: 26 nov. 2026.
+  #referencias-do-texto.ashworth
 
   BRASIL. Ministério da Educação. *Base Nacional Comum Curricular*. Brasília: MEC, 2018. Disponível em: https://www.gov.br/mec/pt-br/cne/arquivos/bncc_ensino_medio.pdf. Acesso em: 25 nov. 2026.
 
-  BROMBERG, Howard. Robert Stirling. In: BENSON, Alvin K. (ed.). *Great lives from history*: inventors and inventions. Pasadena: Salem Press, 2010. v. 4, p. 1037-1039.
+  #referencias-do-texto.bromberg
 
   // Vídeo sem autoria individual: entra pelo título, como no exemplo da NBR
   // 6023 para vídeos do YouTube.
@@ -655,20 +667,20 @@ _Alternativa D, incorreta:_ os dados empíricos comprovam forte dependência ent
 
   DE JONG, Onno. Los experimentos que plantean problemas en las aulas de química: dilemas y soluciones. *Enseñanza de las Ciencias*, Barcelona, v. 16, n. 2, p. 305-314, 1998. Disponível em: https://ensciencias.uab.cat/article/view/v16-n2-jong/2040. Acesso em: 25 nov. 2026.
 
-  DREIER, Casey. NASA just cancelled its advanced spacecraft power program. *The Planetary Society*, [_S. l._], 15 nov. 2013. Disponível em: https://www.planetary.org/articles/20131115-nasa-just-cancelled-its-asrg-program. Acesso em: 26 nov. 2026.
+  #referencias-do-texto.dreier
 
-  KONGTRAGOOL, Bancha; WONGWISES, Somchai. A review of solar-powered Stirling engines and low temperature differential Stirling engines. *Renewable and Sustainable Energy Reviews*, v. 7, n. 2, p. 131-154, 2003. DOI: https://doi.org/10.1016/S1364-0321(02)00053-9.
+  #referencias-do-texto.kongtragool
 
   OLIVEIRA, Jane Raquel Silva de. Contribuições e abordagens das atividades experimentais no ensino de ciências: reunindo elementos para a prática docente. *Acta Scientiae*, Canoas, v. 12, n. 1, p. 139-153, jan./jun. 2010. Disponível em: http://www.periodicos.ulbra.br/index.php/acta/article/download/31/28. Acesso em: 25 nov. 2026.
 
   // A página não traz data; 2010 é o ano de criação registrado no PDF.
-  PODESSER, Erich. Electricity production in rural villages with a biomass Stirling engine. *Renewable Energy*, v. 16, n. 1, p. 1049-1052, 1999. DOI: https://doi.org/10.1016/S0960-1481(98)00369-3.
+  #referencias-do-texto.podesser
 
-  SAAB. The secret to the world's most silent submarine. *Saab*, [_S. l._], 24 mar. 2015. Disponível em: https://saab.com/newsroom/stories/2015/march/the-secret-to-the-worlds-most-silent-submarine. Acesso em: 26 nov. 2026.
+  #referencias-do-texto.saab
 
   SCHULZ, Daniel. *Roteiro experimental*: projeto motor Stirling. Canoas: Colégio Espírito Santo, [2010]. Disponível em: https://www.if.ufrgs.br/~dschulz/motor. Acesso em: 25 nov. 2026.
 
-  THOMBARE, D. G.; VERMA, S. K. Technological development in the Stirling cycle engines. *Renewable and Sustainable Energy Reviews*, v. 12, n. 1, p. 1-38, 2008. DOI: https://doi.org/10.1016/j.rser.2006.07.001.
+  #referencias-do-texto.thombare
 
 ]
 
@@ -677,9 +689,10 @@ _Alternativa D, incorreta:_ os dados empíricos comprovam forte dependência ent
 // da ABNT para ficar mais convidativo: fonte Inter, cores, ilustrações e um
 // gráfico. Só o título do apêndice segue o padrão do documento. A redação é a
 // do grupo; as duas últimas seções, que eram listas, foram reescritas em prosa.
-#heading(numbering: none)[Apêndice A – Texto teórico entregue aos estudantes]
-
-#[
+// O texto fica numa função para servir também à versão avulsa, entregue aos
+// estudantes (texto-teorico.typ). Com `referencias`, uma lista de referências completas, o quadro "Para saber
+// mais" as traz no fim, em vez de remeter às Referências do roteiro.
+#let texto-teorico(referencias: none) = [
 // Paleta do apêndice: o quente e o frio do motor, mais o verde do campo.
 #let quente = rgb("#d1495b")
 #let morno = rgb("#e07a1f")
@@ -1001,7 +1014,7 @@ Motores Stirling acoplados a concentradores solares ou a fornalhas de biomassa v
 
 // Fontes do texto, em linguagem simples; as referências completas estão nas
 // Referências do roteiro.
-#block(above: 22pt, width: 100%, breakable: false, fill: campo.lighten(92%), stroke: (paint: campo, thickness: 1.2pt, dash: "dashed"), radius: 8pt, inset: (x: 14pt, y: 12pt), {
+#block(above: 22pt, width: 100%, breakable: referencias != none, fill: campo.lighten(92%), stroke: (paint: campo, thickness: 1.2pt, dash: "dashed"), radius: 8pt, inset: (x: 14pt, y: 12pt), {
   set par(justify: false)
   block(below: 9pt, text(weight: "bold", size: 12pt, fill: campo.darken(10%))[Para saber mais])
   let fonte(assunto, quem) = block(below: 6pt)[#text(weight: "bold")[#assunto:] #quem]
@@ -1012,9 +1025,22 @@ Motores Stirling acoplados a concentradores solares ou a fornalhas de biomassa v
   fonte[Motores Stirling a biomassa no campo][Podesser (1999).]
   fonte[Os submarinos suecos][Saab (2015), fabricante dos motores.]
   fonte[O gerador Stirling da NASA][Dreier (2013), na The Planetary Society.]
-  text(size: 8.5pt, fill: apoio)[As referências completas estão nas Referências do roteiro.]
+  if referencias == none {
+    text(size: 8.5pt, fill: apoio)[As referências completas estão nas Referências do roteiro.]
+  } else {
+    line(length: 100%, stroke: 0.5pt + campo.lighten(40%))
+    block(above: 9pt, below: 7pt, text(weight: "bold", size: 9pt, fill: campo.darken(10%))[Referências])
+    set text(size: 7.5pt, fill: apoio)
+    // Sem marca-texto: o negrito das referências é o destaque da NBR 6023.
+    show strong: it => text(weight: "bold", it.body)
+    for r in referencias { block(below: 5pt, r) }
+  }
 })
 ]
+
+#heading(numbering: none)[Apêndice A – Texto teórico entregue aos estudantes]
+
+#texto-teorico()
 
 #heading(numbering: none)[Apêndice B – Roteiro de investigação entregue aos estudantes]
 
