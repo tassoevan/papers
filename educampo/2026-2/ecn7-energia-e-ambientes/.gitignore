@@ -1,0 +1,6 @@
+# Cópia local do vídeo do Manual do Mundo (Construa..., 2016), grande demais
+# para o repositório; baixada com yt-dlp, na maior qualidade disponível.
+*.mp4
+# Fotos e vídeos originais da montagem, cedidos por Alexandre da Cruz; os
+# recortes usados nos slides estão em figuras/.
+fotos-montagem/

@@ -65,6 +65,13 @@ tipo (Figura 1, 2…; Tabela 1…; Quadro 1…).
 - No texto, as ilustrações são citadas por referência (`@fig-cascata`), para que
   a numeração se atualize sozinha.
 
+## Notas de rodapé
+
+- Em 10pt e espaçamento simples, separadas do texto por um filete de 5 cm a
+  partir da margem esquerda.
+- A partir da segunda linha, o texto da nota fica alinhado abaixo da primeira
+  letra da primeira palavra, sem recuo de parágrafo.
+
 ## Citações
 
 - Sobrenomes com só a inicial maiúscula, dentro e fora dos parênteses:

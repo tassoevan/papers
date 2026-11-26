@@ -1,6 +1,7 @@
 [tools]
 typst = "0.15.1"
 poppler = "26.09.0"
+yt-dlp = { version = "2026.11.23", rename_exe = "yt-dlp" }
 
 [env]
 TYPST_FONT_PATHS = "{{config_root}}/fonts"

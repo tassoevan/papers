@@ -10,7 +10,7 @@ Papers written by Tasso Evangelista, as Typst sources with their generated PDFs.
 
 ## Building
 
-- Typst and Poppler (`pdfinfo`, `pdftoppm`, `pdftotext`) are pinned through `mise` (`mise.toml`); `mise install` fetches them. Run them as `mise exec -- <tool> …`, since the bare shims may not resolve.
+- Typst, Poppler (`pdfinfo`, `pdftoppm`, `pdftotext`) and yt-dlp are pinned through `mise` (`mise.toml`); `mise install` fetches them. Run them as `mise exec -- <tool> …`, since the bare shims may not resolve.
 - `mise run pdf` rebuilds every PDF under the current folder; `mise run pdf <file.typ>…` rebuilds only the given sources (paths relative to the current folder). Always build through this task rather than calling `typst compile` directly.
 - `mise run watch <file.typ>…` recompiles the given sources on every change, for drafting.
 - A source that differs from HEAD gets its modification time as the PDF's creation timestamp. An unchanged source reuses the date stored in its committed PDF, so rebuilding it gives a byte-identical PDF, even after checkouts or rebases.
