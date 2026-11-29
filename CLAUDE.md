@@ -31,6 +31,8 @@ Papers written by Tasso Evangelista, as Typst sources with their generated PDFs.
 ## Conventions
 
 - Commit messages: `new(scope): …` for a new paper, otherwise `fix`, `chore` or `refactor`, with the top-level folder as scope.
+- Write commit messages in English, whatever the document's language. Names and titles keep their original spelling (e.g. course names, quoted headings).
+- Don't add a `Co-Authored-By` trailer or any other attribution to Claude in commit messages.
 - Write Typst comments in the document's language (pt-BR in `educampo/`).
 - Don't change the authors' wording on your own. Point out typos and inconsistencies, and let the user decide; some apparent mistakes are deliberate (e.g. "matarias" is a valid word).
 
