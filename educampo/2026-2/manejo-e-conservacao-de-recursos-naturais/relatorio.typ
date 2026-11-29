@@ -322,13 +322,13 @@ BRADY, N. C.; WEIL, R. R. *Elementos da natureza e propriedades dos solos*. 3.~e
 
 BRASIL. Conselho Nacional do Meio Ambiente. Resolução nº 33, de 7 de dezembro de 1994. Define estágios sucessionais das formações vegetais que ocorrem na região de Mata Atlântica do Estado do Rio Grande do Sul. *Diário Oficial da União*: seção 1, Brasília, DF, n. 248, p. 21352-21353, 30 dez. 1994.
 
-GOOGLE EARTH. [Vista aérea da Tekoa Tape Porã]. [S. l.]: Google, 2026. Imagem de satélite. Disponível em: https://earth.google.com/. Acesso em: 9 nov. 2026.
+GOOGLE EARTH. [Vista aérea da Tekoa Tape Porã]. [_S. l._]: Google, 2026. Imagem de satélite. Disponível em: https://earth.google.com/. Acesso em: 9 nov. 2026.
 
-KÄMPF, N.; CURI, N. Formação e evolução do solo (Pedogênese). In: KER, J. C. et al. (ed.). *Pedologia: Fundamentos*. Viçosa, MG: Sociedade Brasileira de Ciência do Solo, 2012. p. 207-302.
+KÄMPF, N.; CURI, N. Formação e evolução do solo (Pedogênese). _In_: KER, J. C. _et al._ (ed.). *Pedologia: Fundamentos*. Viçosa, MG: Sociedade Brasileira de Ciência do Solo, 2012. p. 207-302.
 
 MACARTHUR, R. H.; WILSON, E. O. *The Theory of Island Biogeography*. Princeton, NJ: Princeton University Press, 1967.
 
-MAPA GUARANI DIGITAL. [S. l.], [2026]. Disponível em: https://guarani.map.as/. Acesso em: 11 nov. 2026.
+MAPA GUARANI DIGITAL. [_S. l._], [2026]. Disponível em: https://guarani.map.as/. Acesso em: 11 nov. 2026.
 
 MEURER, E. J. (org.). *Fundamentos de química do solo*. 6.~ed. Porto Alegre: Evangraf, 2017. 290 p.
 
@@ -338,4 +338,4 @@ RIO GRANDE DO SUL. Secretaria de Planejamento, Governança e Gestão. *Atlas soc
 
 RIO GRANDE DO SUL. Secretaria do Meio Ambiente e Infraestrutura. Departamento de Gestão de Recursos Hídricos e Saneamento. *Nota Técnica nº 002/2020/DIPLA/DRHS*: inserção de municípios e bacias hidrográficas no Estado do Rio Grande do Sul. Porto Alegre: SEMA, 7 ago. 2020. Disponível em: https://sema.rs.gov.br/upload/arquivos/202108/23155725-nt-dipla-2020-002-municipios-e-bacias.pdf. Acesso em: 14 nov. 2026.
 
-SANTOS, R. D. dos et al. *Manual de descrição e coleta de solo no campo*. 7.~ed. Viçosa, MG: Sociedade Brasileira de Ciência do Solo, 2015. 101 p.
+SANTOS, R. D. dos _et al._ *Manual de descrição e coleta de solo no campo*. 7.~ed. Viçosa, MG: Sociedade Brasileira de Ciência do Solo, 2015. 101 p.
