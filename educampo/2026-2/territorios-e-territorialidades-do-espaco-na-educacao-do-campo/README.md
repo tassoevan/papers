@@ -14,7 +14,10 @@ registra as decisões próprias dele e o que ainda está em aberto.
 - `analise-oficina.pdf`: PDF gerado, versionado junto com o código.
 - `figuras/`: logotipos do curso e da UFRGS, copiados de
   `../manejo-e-conservacao-de-recursos-naturais/figuras/`, porque o Typst não lê
-  arquivos fora da pasta do documento.
+  arquivos fora da pasta do documento, e as fotos das Figuras 1 e 2, com os
+  rostos desfocados.
+- `fotos/`: fotos originais das oficinas. Ficam fora do repositório (no
+  `.gitignore`), porque mostram o rosto de crianças e adolescentes.
 
 Para gerar o PDF, a partir da raiz do repositório:
 
@@ -34,6 +37,21 @@ mise run pdf educampo/2026-2/territorios-e-territorialidades-do-espaco-na-educac
   por 6pt, como no relatório de Manejo, e não centralizado e separadas por uma
   linha em branco, como em [../../ABNT.md](../../ABNT.md).
 - O texto foi convertido de um `analise-oficina.md`, que não foi versionado.
+
+### Figuras
+
+- Uma foto de cada escola: `20261029_145455.jpg` (EMEF São Paulo, 29 out. 2026,
+  pelo nome do arquivo) e `Arasaty oficina2.jpeg` (EEIEF Arasaty), escolhidas
+  por mostrarem o trabalho sobre os mapas com o menor número de rostos.
+- Para cumprir o ECA (Lei 8.069/1990, arts. 17 e 18, sobre a preservação da
+  imagem e da identidade), os rostos visíveis dos estudantes foram desfocados,
+  numa elipse justa ao rosto; os que aparecem de costas, cobertos pelo cabelo
+  ou de cabeça baixa ficaram como estão. O rosto de Juliane, colega do grupo
+  (Figura 1, de camiseta da UFRGS), não foi desfocado. Os metadados (EXIF, que
+  pode conter a localização) foram retirados. A fonte de cada figura diz que os
+  rostos foram desfocados.
+- As figuras são citadas no texto ("(Figura 1)", "(Figura 2)"), como pede a
+  ABNT; essas duas referências foram acrescentadas ao texto dos autores.
 
 ### Citações no texto
 
@@ -183,6 +201,13 @@ Conferidas em 29 nov. 2026. Alterações em relação ao original:
   grafia de Albán Achinte. "Território-rede" não aparece no que foi lido sobre
   o livro de 2021; por isso, cita *O mito da desterritorialização* (2004).
 - **Santos**: as afirmações atribuídas a ele não foram conferidas nos livros.
+
+### Figuras
+
+- A fonte das fotos é "Os autores (2026)"; falta confirmar quem as tirou e, se
+  for o caso, a data da oficina na EEIEF Arasaty.
+- O uso de imagem de crianças e adolescentes, mesmo com o rosto desfocado, pode
+  exigir autorização dos responsáveis ou da escola; isso não foi verificado.
 
 ### Dados não conferidos
 

@@ -106,6 +106,24 @@
   })
 }
 
+// Ilustrações conforme a ABNT (NBR 14724), como no relatório de Manejo,
+// centralizadas e nas fontes e espaçamentos do texto: a legenda vem acima
+// ("Figura 1 – Título", sem ponto final, em 11pt), separada da imagem por 6pt;
+// a fonte vem logo abaixo, em 10pt e espaçamento simples. Uma linha em branco
+// separa a figura do texto. No texto, as figuras são citadas por referência
+// (`@fig-sao-paulo`).
+#set figure(gap: 6pt)
+#set figure.caption(position: top, separator: [ – ])
+#show figure: set par(first-line-indent: 0pt, justify: false)
+#show figure: it => {
+  let linha = 1.25 * 1.2099 * 11pt
+  block(above: linha, below: linha, breakable: false, width: 100%, it)
+}
+#let figura(path, width, titulo, fonte) = figure(kind: image, caption: titulo, {
+  image(path, width: width)
+  block(above: 6pt, text(size: 10pt, ..edges(1))[Fonte: #fonte.])
+})
+
 // Notas de rodapé (NBR 14724): 10pt, espaçamento simples, separadas do texto
 // por um filete de 5 cm a partir da margem esquerda, com as linhas seguintes
 // alinhadas abaixo da primeira letra do texto da nota.
@@ -143,11 +161,27 @@
 
 Entre outubro e novembro de 2026, foram realizadas três oficinas de cartografia afetiva: duas com estudantes dos anos finais da EMEF São Paulo e uma com estudantes de diferentes idades da EEIEF Arasaty, ambas escolas do campo localizadas em Guaíba/RS. As atividades integraram as ações de extensão da disciplina Territórios e Territorialidades do Espaço na Educação do Campo, do curso de Licenciatura em Educação do Campo, e tiveram como objetivo identificar e representar os territórios de vida dos participantes, reconhecendo suas territorialidades, relações afetivas, experiências cotidianas e formas de apropriação dos espaços.
 
-A proposta utilizou mapas desenhados sobre tecidos de algodão, em diferentes escalas, que foram customizados pelos estudantes com desenhos, pinturas, linhas, miçangas e outros materiais. Na EMEF São Paulo, os alunos localizaram suas moradias e identificaram lugares de que gostam, que frequentam com suas famílias e de que não gostam, sendo essas as principais categorias utilizadas pelas turmas. Os estudantes dos anos finais também representaram os trajetos dos ônibus escolares e trouxeram referências às atividades produtivas da região, como lavouras, engenhos de arroz e açudes.
+A proposta utilizou mapas desenhados sobre tecidos de algodão, em diferentes escalas, que foram customizados pelos estudantes com desenhos, pinturas, linhas, miçangas e outros materiais. Na EMEF São Paulo, os alunos localizaram suas moradias e identificaram lugares de que gostam, que frequentam com suas famílias e de que não gostam, sendo essas as principais categorias utilizadas pelas turmas. Os estudantes dos anos finais também representaram os trajetos dos ônibus escolares e trouxeram referências às atividades produtivas da região, como lavouras, engenhos de arroz e açudes (@fig-sao-paulo).
+
+// Os rostos foram desfocados para preservar a identidade das crianças e
+// adolescentes (ECA, art. 17); os originais ficam fora do repositório.
+#figura(
+  "figuras/oficina-emef-sao-paulo.jpg",
+  100%,
+  [Oficina de cartografia afetiva na EMEF São Paulo],
+  [Os autores (2026). Rostos desfocados para preservar a identidade dos estudantes],
+) <fig-sao-paulo>
 
 A atividade evidenciou o bom conhecimento geográfico e o senso de localização dos estudantes, além do vínculo afetivo com o território. Houve intenso envolvimento nas conversas e na identificação dos lugares, embora tenha sido observada certa dificuldade na utilização dos materiais artísticos para personalizar os mapas. Entre os espaços mais citados estavam a escola, estabelecimentos comerciais e localidades da região. Também foram identificados lugares associados a experiências negativas, demonstrando que as relações com o território envolvem tanto pertencimento quanto conflitos e rejeições.
 
-Na EEIEF Arasaty, localizada na Tekoa Tape Porã, comunidade Guarani Mbya, a oficina contou com dez estudantes, entre 6 e 15 anos. Foi utilizado um mapa em escala ampliada da área da aldeia, buscando compreender como a comunidade ocupa e utiliza seu território. Os estudantes demonstraram facilidade na localização espacial e grande desenvoltura na representação artística, realizando desenhos, pinturas e modelagens de maneira espontânea. As representações incluíram moradias, escola, fogueira de convivência, locais de caça, animais da região, pomar, campo de futebol e açudes. Durante a atividade, os participantes também expressaram a necessidade de uma casa de reza na comunidade. A oficina foi marcada pela participação coletiva e pelo uso do idioma Guarani nas interações entre os estudantes.
+Na EEIEF Arasaty, localizada na Tekoa Tape Porã, comunidade Guarani Mbya, a oficina contou com dez estudantes, entre 6 e 15 anos. Foi utilizado um mapa em escala ampliada da área da aldeia, buscando compreender como a comunidade ocupa e utiliza seu território. Os estudantes demonstraram facilidade na localização espacial e grande desenvoltura na representação artística, realizando desenhos, pinturas e modelagens de maneira espontânea. As representações incluíram moradias, escola, fogueira de convivência, locais de caça, animais da região, pomar, campo de futebol e açudes. Durante a atividade, os participantes também expressaram a necessidade de uma casa de reza na comunidade. A oficina foi marcada pela participação coletiva e pelo uso do idioma Guarani nas interações entre os estudantes (@fig-arasaty).
+
+#figura(
+  "figuras/oficina-eeief-arasaty.jpg",
+  100%,
+  [Oficina de cartografia afetiva na EEIEF Arasaty],
+  [Os autores (2026). Rostos desfocados para preservar a identidade dos estudantes],
+) <fig-arasaty>
 
 De modo geral, as oficinas permitiram reconhecer diferentes formas de vivenciar, compreender e representar o território, evidenciando que ele ultrapassa sua dimensão geográfica e envolve relações de pertencimento, memória, convivência, trabalho, cultura e identidade. As experiências também revelaram diferenças entre os grupos quanto às formas de expressão e apropriação dos materiais, reforçando a importância de considerar os contextos socioculturais de cada comunidade no planejamento das práticas educativas. A cartografia afetiva mostrou-se, assim, um instrumento potente para valorizar os saberes dos estudantes, dar visibilidade às suas experiências e compreender os territórios como espaços de vida e construção de identidades.
 
