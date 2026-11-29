@@ -65,3 +65,17 @@ mise run pdf educampo/inventario-da-realidade/inventario-da-realidade.typ
 - O documento não tem os elementos pré-textuais da NBR 14724 (folha de rosto,
   resumo, sumário, lista de ilustrações). Se forem necessários, o sumário e a
   lista de ilustrações podem ser gerados com `outline()`.
+
+## Participação Das Disciplinas No Inventário Da Realidade
+
+### 2026-2
+
+Disciplina | Aspectos Previstos Junto Ao Inventário
+-----------|---------------------------------------
+Educação em Ciências da Natureza 6 - Paisagens e arquiteturas do campo | ...
+Educação em Ciências da Natureza 7 - Energias e Ambientes |  As percepções sobre Energia no Planeta, manutenção das condições da Vida; impactos sócio-ambientais dos processos de geração de energia; a percepção dos processos alternativos de geração de energia; processos de transformações bio-fisico-químicas no campo; agentes e processos de contaminação química no campo; materiais didáticos contra hegemônicos.
+Território e Territorialidades do espaço na educação do campo | Mapeamento dos territórios de vivência das comunidades inventariadas.
+Política e Organização da Educação Básica do campo |  Analisar documentos oficiais das políticas públicas para a Educação do Campo nos âmbitos nacional (MEC) e estadual (RS), relacionando suas diretrizes com a realidade das escolas do campo presentes nas comunidades investigadas no Inventário da Realidade. Relacionar os achados com a realidade das escolas das comunidades do inventário, respondendo: Que aspectos previstos nas diretrizes estão sendo efetivados? O que ainda não se concretiza? Quais contradições ou lacunas são percebidas? Como o contexto local dialoga ou diverge das políticas formuladas?
+Representação Gráfica de Ambientes | ...
+Sustentabilidade no campo | Identificação dos Indicadores de Sustentabilidade presentes no território
+Manejo e conservação de recursos Naturais | ...
