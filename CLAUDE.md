@@ -12,6 +12,7 @@ Papers written by Tasso Evangelista, as Typst sources with their generated PDFs.
 
 - Typst, Poppler (`pdfinfo`, `pdftoppm`, `pdftotext`) and yt-dlp are pinned through `mise` (`mise.toml`); `mise install` fetches them. Run them as `mise exec -- <tool> …`, since the bare shims may not resolve.
 - `mise run pdf` rebuilds every PDF under the current folder; `mise run pdf <file.typ>…` rebuilds only the given sources (paths relative to the current folder). Always build through this task rather than calling `typst compile` directly.
+- Sources whose name starts with `_` (`_coleta.typ`) are modules, only imported by other sources: `mise run pdf` and the pre-commit hook skip them, and they have no PDF.
 - `mise run watch <file.typ>…` recompiles the given sources on every change, for drafting.
 - A source that differs from HEAD gets its modification time as the PDF's creation timestamp. An unchanged source reuses the date stored in its committed PDF, so rebuilding it gives a byte-identical PDF, even after checkouts or rebases.
 - Generated PDFs are committed together with their source. The pre-commit hook in `.githooks/` does this: it rebuilds the PDF of every source whose folder has staged changes and stages it, and refuses the commit if that folder also has unstaged changes. It is enabled per clone with `git config core.hooksPath .githooks`.

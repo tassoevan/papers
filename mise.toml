@@ -36,7 +36,8 @@ timestamp() {
 if [ -n "${usage_file:-}" ]; then
   printf '%s\n' $usage_file
 else
-  find . -name '*.typ' -not -path './.git/*'
+  # Files starting with `_` are modules, only imported by other sources.
+  find . -name '*.typ' -not -name '_*' -not -path './.git/*'
 fi | while read -r f; do
   echo "$f"
   typst compile --creation-timestamp "$(timestamp "$f")" "$f"

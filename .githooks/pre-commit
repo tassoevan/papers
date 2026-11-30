@@ -9,6 +9,9 @@ staged=$(git diff --cached --name-only --diff-filter=ACMRD)
 
 sources=
 for src in $(git ls-files -- '*.typ'); do
+  # Modules (`_*.typ`) have no PDF of their own; their importers, in the same
+  # folder, are rebuilt instead.
+  case ${src##*/} in _*) continue ;; esac
   dir=$(dirname "$src")
   pdf=${src%.typ}.pdf
   # Any staged change in the source's folder, other than its own PDF, can
