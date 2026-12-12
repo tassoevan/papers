@@ -1,0 +1,4 @@
+# Pacote do banco de imagens, com os originais em resolução cheia (~70 MB);
+# as imagens já estão em figuras/candidatas/. Recriar com:
+#   python3 -I scripts/zipar-banco.py
+banco-de-imagens.zip
